@@ -1,0 +1,3 @@
+# Banking Complaint Case Tracker on Salesforce
+Salesforce DX sample: custom Complaint object, Apex routing, 48-hour SLA and breach flag, REST API, LWC intake, tests, and Python-to-SQL Server sync. Authenticate with `sf org login web`, deploy `sf project deploy start --source-dir force-app`, test with `sf apex test run`. Configure sync environment variables SF_BASE_URL, SF_ACCESS_TOKEN and SQLSERVER_CONNECTION_STRING. Use `python python_sync/sync_cases.py`. LWC currently displays client-side form validation/confirmation stub; connect to Apex before operational use.
+API POST `/services/apexrest/complaints/`. Sync table schema in sql/complaints.sql.
