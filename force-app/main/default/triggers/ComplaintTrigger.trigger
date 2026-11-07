@@ -1,0 +1,1 @@
+trigger ComplaintTrigger on Complaint__c(before insert,before update){ComplaintRoutingService.route(Trigger.new);for(Complaint__c c:Trigger.new)c.SLA_Breached__c=c.SLA_Deadline__c!=null&&c.SLA_Deadline__c<System.now()&&c.Status__c!='Resolved'&&c.Status__c!='Closed';}
