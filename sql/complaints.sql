@@ -1,0 +1,1 @@
+CREATE TABLE dbo.Complaints(SalesforceId varchar(18) primary key,ComplaintNumber varchar(40),CustomerName nvarchar(100),CustomerEmail nvarchar(254),Category nvarchar(50),Description nvarchar(max),Status nvarchar(40),AssignedQueue nvarchar(80),SlaDeadline datetimeoffset,SlaBreached bit,CreatedAt datetimeoffset);

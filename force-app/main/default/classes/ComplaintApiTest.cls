@@ -1,0 +1,1 @@
+@IsTest private class ComplaintApiTest{@IsTest static void badPayload400(){RestRequest q=new RestRequest();q.requestUri='/services/apexrest/complaints';q.httpMethod='POST';q.requestBody=Blob.valueOf('{}');RestContext.request=q;RestContext.response=new RestResponse();ComplaintApi.create();System.assertEquals(400,RestContext.response.statusCode);}}
